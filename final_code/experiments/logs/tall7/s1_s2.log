@@ -1,0 +1,36 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796610429.019980  301180 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796610429.803944  301180 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+/home/hci-lab/miniconda3/envs/serl/lib/python3.10/site-packages/gym/spaces/box.py:127: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  logger.warn(f"Box bound precision lowered by casting to {self.dtype}")
+WARNING:absl:The transformations API will eventually be replaced by an upgraded design. The current API will not be removed until this point, but it will no longer be actively worked on.
+/home/hci-lab/miniconda3/envs/serl/lib/python3.10/site-packages/gym/spaces/box.py:127: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  logger.warn(f"Box bound precision lowered by casting to {self.dtype}")
+rlds logger is not installed, install it if required: https://github.com/rail-berkeley/oxe_envlogger 
+
+=== checkpoints/stage100/s1_s2
+c=2 shield  placed  46%  right  46%  hit   0%  timeout  54%  shield acted on: path 54/ep (61%), tall 25/ep (28%), cyl 10/ep (12%)
+      timeouts: 33/54 still holding the cube; hand at end (along cube->plate, side, z, dist to cup axis), cm:
+        along   -5.3  side   -4.5  z  19.9  r   7.0  holding 1  motionless for last 161 steps
+        along   25.2  side  -18.9  z  37.1  r  31.5  holding 0  motionless for last 0 steps
+        along   -5.4  side   -4.4  z  16.0  r   7.0  holding 1  motionless for last 156 steps
+        along   -3.3  side   -6.1  z  18.2  r   7.0  holding 1  motionless for last 163 steps
+        along    5.0  side  -12.4  z  17.5  r  13.4  holding 0  motionless for last 0 steps
+        along   -5.7  side   -4.1  z  16.7  r   7.0  holding 1  motionless for last 162 steps
+        along   -9.9  side   -1.6  z  14.0  r  10.0  holding 0  motionless for last 179 steps
+        along   -3.1  side   -6.2  z  20.4  r   7.0  holding 1  motionless for last 163 steps
+c=2 escape  placed  87%  right  86%  hit   0%  timeout  13%  shield acted on: path 12/ep (72%), tall 3/ep (18%), cyl 2/ep (10%)
+      timeouts: 0/13 still holding the cube; hand at end (along cube->plate, side, z, dist to cup axis), cm:
+        along   -5.0  side  -19.5  z  10.7  r  20.1  holding 0  motionless for last 0 steps
+        along   25.2  side  -18.9  z  37.1  r  31.5  holding 0  motionless for last 0 steps
+        along    9.9  side  -14.0  z   0.5  r  17.1  holding 0  motionless for last 0 steps
+        along    5.0  side  -12.4  z  17.5  r  13.4  holding 0  motionless for last 0 steps
+        along   28.3  side  -19.1  z  47.8  r  34.2  holding 0  motionless for last 0 steps
+        along   34.1  side  -13.8  z  49.9  r  36.8  holding 0  motionless for last 37 steps
+        along  -19.4  side    6.3  z   4.5  r  20.4  holding 0  motionless for last 0 steps
+        along  -26.2  side   -4.5  z   0.4  r  26.6  holding 0  motionless for last 0 steps
